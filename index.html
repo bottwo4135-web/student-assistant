@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Student Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Smart Student Assistant</h1>
+        <nav>
+            <button class="nav-btn">Timetable</button>
+            <button class="nav-btn">Reminders</button>
+            <button class="nav-btn">Notes</button>
+            <button class="nav-btn">Notifications</button>
+        </nav>
+    </header>
+    <main>
+        <section class="card" id="timetable-section">
+            <h2>Weekly Timetable</h2>
+            <form id="timetable-form">
+                <input type="text" name="subject" placeholder="Subject" required>
+                <input type="time" name="time" required>
+                <input type="text" name="location" placeholder="Location" required>
+                <select name="day" required>
+                    <option value="">Day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                    <option>Sunday</option>
+                </select>
+                <button type="submit" class="add-btn">Add</button>
+            </form>
+            <div id="timetable-container"></div>
+        </section>
+
+        <section class="card" id="reminders-section" style="display:none;">
+            <h2>Reminders</h2>
+            <form id="reminder-form">
+                <input type="text" name="title" placeholder="Reminder Title" required>
+                <input type="datetime-local" name="datetime" required>
+                <button type="submit" class="add-btn">Add Reminder</button>
+            </form>
+            <div id="reminders-list"></div>
+        </section>
+
+        <section class="card" id="notes-section" style="display:none;">
+            <h2>Notes</h2>
+            <form id="note-form">
+                <input type="text" name="subject" placeholder="Subject" required>
+                <textarea name="note" placeholder="Write your note..." required></textarea>
+                <button type="submit" class="add-btn">Add Note</button>
+            </form>
+            <div id="notes-list"></div>
+        </section>
+
+        <section class="card" id="notifications-section" style="display:none;">
+            <h2>Notifications</h2>
+            <div id="notifications-list"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Smart Student Assistant</p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
